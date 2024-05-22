@@ -1,0 +1,9 @@
+Procedure for accurately identifying all members of a gene family in targeted species:
+
+
+
+![Fig2](https://github.com/bennestor/gene_identification/assets/7893322/b14f6d4c-187d-495e-8450-131f366460e3)
+
+Suggested approach for homolog identification based on sequence identity and profile domains. Input sequences are either from model species or a diverse range of protein sequences using a phylogenetically diverse species range or clustered protein sequence database. These input sequences are compared with the target predicted proteome using Basic Local Alignment Search Tool (BLAST) protein (blastp) or Position-Specific Iterative BLAST (PSI-BLAST). Hidden Markov Modeler (HMMER) is then applied with a user-generated profile or downloaded Pfam profile to identify candidate homologs based on both sequence identity and profile domains. If the target gene family is relatively small, the genome sequence can be checked to ensure that no unannotated genes have been missed. In the genome sequence check, a translated BLAST nucleotide (tblastn) search of the genome sequence will identify potential unannotated genes that can be extracted along with flanking sequences. The potential genes can be validated by using gene prediction tools or alignment with the coding DNA sequence (CDS) of previously identified genes in the target gene family. After all candidate homologs have been identified, the protein translations are further confirmed by phylogenetic comparison and alignment to other known proteins in the same gene family. Confirmation can also be performed using a BLAST search of the National Center for Biotechnology Information (NCBI) non-redundant (NR) database and examination of the top hit annotations.
+
+Nestor, B.J., Bayer, P.E., Fernandez, C.G.T. et al. Approaches to increase the validity of gene family identification using manual homology search tools. Genetica 151, 325–338 (2023). https://doi.org/10.1007/s10709-023-00196-8
